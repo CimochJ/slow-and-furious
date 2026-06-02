@@ -1,0 +1,14 @@
+../Core/Src/main.c:75:17:readWordINA	3
+../Core/Src/main.c:167:6:generateObstacle	1
+../Core/Src/main.c:174:6:drawGame	4
+../Core/Src/main.c:201:6:handleInput	13
+../Core/Src/main.c:227:6:updateGame	15
+../Core/Src/main.c:280:6:MainMenu	1
+../Core/Src/main.c:293:6:HAL_UART_RxCpltCallback	2
+../Core/Src/main.c:308:5:main	2
+../Core/Src/main.c:390:6:SystemClock_Config	4
+../Core/Src/main.c:440:13:MX_I2C1_Init	4
+../Core/Src/main.c:509:13:MX_SPI1_Init	2
+../Core/Src/main.c:552:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:587:13:MX_GPIO_Init	1
+../Core/Src/main.c:651:6:Error_Handler	1
